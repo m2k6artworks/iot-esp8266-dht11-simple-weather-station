@@ -1,0 +1,17 @@
+# PlatformIO Environment & Build Files
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# Local Configuration & IDE Files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Operating System Files
+Thumbs.db
+Desktop.ini
+.DS_Store
